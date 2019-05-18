@@ -1,0 +1,1 @@
+![alt text](http://madsschou.com//github/simple%20jquery%20datepicker.png)
